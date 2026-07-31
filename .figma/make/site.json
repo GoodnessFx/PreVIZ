@@ -1,0 +1,10 @@
+{
+  "description": "PreViz empowers designers and teams to visualize and prototype projects seamlessly, enhancing collaboration and streamlining the creative process.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
